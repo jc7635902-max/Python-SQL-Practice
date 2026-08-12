@@ -1,3 +1,4 @@
+
 # Python-SQL-Practice
 
 ## Goal
@@ -19,3 +20,5 @@ Python and SQL practical training.
 
 - Student Score Analysis
 - QA Data Analysis
+
+
